@@ -1,9 +1,9 @@
 Campus Event Management Platform
 
-This is my full-stack project built to manage college events. The idea is simple:
-Admins can create events → Students register → Attendance is tracked → Feedback is collected → Reports are generated.
+(This is my full-stack project built to manage college events. The idea is simple:
+Admins can create events → Students register → Attendance is tracked → Feedback is collected → Reports are generated.)
 
-As of my understanding, It’s meant to solve a real problem I’ve seen in college events — most of them are managed using Excel sheets or WhatsApp groups, which is messy and not scalable.
+(As of my understanding, It’s meant to solve a real problem I’ve seen in college events — most of them are managed using Excel sheets or WhatsApp groups, which is messy and not scalable.)
 
 Features (Only Current)
 
@@ -23,16 +23,16 @@ Attendance + Feedback APIs are ready, frontend pages are stubs
 
 Tech Stack
 
-For Backend: Node.js, Express.js, PostgreSQL
+(For Backend): Node.js, Express.js, PostgreSQL
 
-For Frontend: React + Vite + Tailwind CSS
+(For Frontend): React + Vite + Tailwind CSS
 
-For Database: PostgreSQL with UUIDs + relationships
+(For Database): PostgreSQL with UUIDs + relationships
 
 Auth (planned): JWT (access + refresh tokens)(not yet implemented due to time constraints)
 
 --Project Structure
-The project structure is provided in assignment folder
+(The project structure is provided in assignment folder)
 
 --Setup & Run Instructions
 1. Clone the repo
