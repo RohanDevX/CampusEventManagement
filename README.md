@@ -32,25 +32,7 @@ For Database: PostgreSQL with UUIDs + relationships
 Auth (planned): JWT (access + refresh tokens)(not yet implemented due to time constraints)
 
 --Project Structure
-CampusEventManagement/
-├── backend/
-│   ├── controllers/  
-│   ├── routes/        # API endpoints
-│   ├── models/        
-│   ├── app.js         # Express server 
-│   ├── db.js          
-│   ├── seed.js        # Sample data (just for refernece)
-│   └── schema.sql     #  schema(also included in assignment section)
-├── frontend/
-│   ├── src/
-│   │   ├── components/ # Reusable UI
-│   │   ├── pages/      # Events, Reports, etc.
-│   │   ├── services/   # API calls
-│   │   └── App.jsx     # Main app
-│   ├── public/         # Static assets
-└── assignment/
-    ├── docs/           # Design docs
-    └── screenshots/    # Demo screenshots
+The project structure is provided in assignment folder
 
 --Setup & Run Instructions
 1. Clone the repo
