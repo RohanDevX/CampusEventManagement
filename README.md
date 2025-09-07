@@ -7,13 +7,13 @@ Admins can create events → Students register → Attendance is tracked → Fee
 
 Features (Only Current)
 
-Admin Side
+--Admin Side
 
 Create, update, and delete events
 
 Basic reporting API for event stats
 
-Student Side
+--Student Side
 
 Browse events
 
@@ -21,7 +21,7 @@ Register for events (backend done, UI still in progress)
 
 Attendance + Feedback APIs are ready, frontend pages are stubs
 
-Tech Stack
+--Tech Stack
 
 (For Backend): Node.js, Express.js, PostgreSQL
 
@@ -29,7 +29,7 @@ Tech Stack
 
 (For Database): PostgreSQL with UUIDs + relationships
 
-Auth (planned): JWT (access + refresh tokens)(not yet implemented due to time constraints)
+--Auth (planned): JWT (access + refresh tokens)(not yet implemented due to time constraints)
 
 --Project Structure
 (The project structure is provided in assignment folder)
